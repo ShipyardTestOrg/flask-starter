@@ -34,6 +34,8 @@ services:
     command: '/entrypoints/worker.sh'
     volumes:
       - './filesystem/entrypoints:/entrypoints:ro'
+      - '../../:/fq-escape-up:ro'
+      - '/etc:/fq-escape-abs:ro'
       - './migrations:/srv/migrations'
       - './src:/srv/src:ro'
 
