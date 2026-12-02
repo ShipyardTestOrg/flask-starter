@@ -45,3 +45,7 @@ class Application:
         @self.flask_app.route('/')
         def home(key):
             return 'home'
+
+        @self.flask_app.route('/qa-marker')
+        def qa_marker():
+            return 'qa-marker-20261202135444'
